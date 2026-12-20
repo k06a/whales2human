@@ -22,6 +22,8 @@ For each sharp case, find up to three mild calls from the same date and collecti
 
 The Caribbean result uses many calls from one birth encounter. It is an exploratory comparison after inspecting the collections. The small Pacific advantage after matching is a reason to test local recording and repertoire differences. Most sharp Caribbean examples still stop before seven.
 
+The [clan repertoire check](../theories/current/clan-lexicon.md) points to repertoire differences. In the Pacific the SH clan uses a similar opening for a short coda type (0 of 9 sharp codas reached seven), while PALI resembles the Caribbean EC1 clan (4 of 8 against 2 of 66). Within EC1 the rule mostly separates the rare long types 7D2 and 8D from the common 1+1+3. On the CETI22 and CETI23 sheets, which W04 did not use, 9 of 11 sharp codas reached seven against 4 of 178 mild ones. The clan comparisons are exploratory and the samples are small.
+
 The development sample excludes disputed duplicate assignments. Row 110 uses a nine-click reconstruction from [WhAM clip 1301](../SOURCES.md#s07-wham-clips). We left out the May file that inspired this comparison, `sw143a_Coda_8`. Later checks suggested at least one apparent seven could combine two shorter calls. We retain the original score and flag the ambiguity.
 
 [Counts by date and how to add them](../experiments/README.md#fourth-click) · [Test the ending against independent annotations](../theories/current/endings.md)

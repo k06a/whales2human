@@ -2174,3 +2174,15 @@ in each and their difference. Expect 7/14, 1/3 and 4/13 with
 differences .17435897, 0 and .04210526. Drop lines count estimable
 and total deletions then give extrema. Clock lines show tag, number
 of estimable shifts, extrema and nearest negative settings in ms.
+
+## W04 by clan
+
+The [clan lexicon check](../theories/current/clan-lexicon.md) applies the unchanged W04 rule by clan, social unit, coda type and file. Its [plan](clan-lexicon-plan.md) was committed before the S62R sheets were scored. Download the inputs listed in [SOURCES.md](../SOURCES.md): `DominicaCodas.csv` from S01, `pacific_coda_data.csv` from S02 and the 33 Haifa `.xls` sheets from S62R. The script checks both CSV files against their recorded SHA-256. Reading the sheets needs `xlrd` in an isolated environment.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install xlrd==2.0.2
+.venv/bin/python -I experiments/clan_lexicon.py --dominica "$D/S01/DominicaCodas.csv" --pacific "$D/S02/pacific_coda_data.csv" --remote "$D/S62R/xls" --counts clan-lexicon-counts.csv
+```
+
+Expected: S01 EC1 sharp 38/78, mild 26/651; S02 PALI 4/8 and 2/66, SH 0/9 and 2/8; S62R sharp 9/11, mild 4/178. The script drops the 2015-04-01 to 2015-12-31 window and repeated views within 2 ms. [clan-lexicon-counts.csv](clan-lexicon-counts.csv) holds only the per-group counts.
